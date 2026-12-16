@@ -47,7 +47,7 @@ gui:
       - "#cad3f5"
 git:
   overrideGpg: true
-  autoFetch: true
+  autoFetch: false
   diffRenderers:
     - colorArg: always
       command: |
