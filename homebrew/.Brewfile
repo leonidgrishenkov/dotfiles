@@ -7,6 +7,7 @@ tap "go-task/tap", trusted: true
 tap "gromgit/brewtils", trusted: true
 tap "jnsahaj/lumen"
 tap "lusingander/tap", trusted: true
+tap "nvidia/openshell"
 tap "stablyai/orca"
 tap "steipete/tap"
 tap "theboredteam/boring-notch", "https://github.com/TheBoredTeam/homebrew-boring-notch", trusted: true
@@ -35,10 +36,6 @@ brew "awscli"
 brew "bandwhich"
 # Bourne-Again SHell, a UNIX command interpreter
 brew "bash"
-# C library implementing the SSH2 protocol
-brew "libssh2"
-# C library of Git core methods that is re-entrant and linkable
-brew "libgit2"
 # Clone of cat(1) with syntax highlighting and Git integration
 brew "bat"
 # Asynchronous DNS library
@@ -69,12 +66,18 @@ brew "direnv"
 brew "doctl"
 # More intuitive version of du in rust
 brew "dust"
+# C library implementing the SSH2 protocol
+brew "libssh2"
+# C library of Git core methods that is re-entrant and linkable
+brew "libgit2"
 # Modern, maintained replacement for ls
 brew "eza"
 # Simple, fast and user-friendly alternative to find
 brew "fd"
 # User-friendly command-line shell for UNIX-like operating systems
 brew "fish"
+# Open and extensible continuous delivery solution for Kubernetes
+brew "fluxcd"
 # Command-line fuzzy finder written in Go
 brew "fzf"
 # GNU database manager
@@ -183,12 +186,16 @@ brew "rsync"
 brew "rust"
 # Declarative secrets management tool
 brew "secretspec"
+# Editor of encrypted files
+brew "sops"
 # SQL linter and auto-formatter for Humans
 brew "sqlfluff"
 # Cross-shell prompt for astronauts
 brew "starship"
 # Organize software neatly under a single directory tree (e.g. /usr/local)
 brew "stow"
+# Interactive TUI for Homebrew
+brew "taproom"
 # Very fast implementation of tldr in Rust
 brew "tealdeer"
 # General purpose fuzzy finder TUI
@@ -236,12 +243,12 @@ brew "birdayz/kaf/kaf"
 brew "bro3886/tap/ical"
 # High-performance, cross-platform network monitoring tool with TUI
 brew "domcyrus/rustnet/rustnet"
-# Interactive TUI for Homebrew
-brew "gromgit/brewtils/taproom", trusted: true
 # lumen is a command-line tool that can show pretty diff, generate commit messages with AI, summarise diffs / commits, and more without requiring an API key.
 brew "jnsahaj/lumen/lumen", trusted: true
 # TUI application for AWS S3 written in Rust using ratatui
 brew "lusingander/tap/stu"
+# Safe, private runtime for autonomous AI agents
+brew "nvidia/openshell/openshell", trusted: true
 # Fast CLI for Apple Reminders
 brew "steipete/tap/remindctl", trusted: true
 # Interactive TUI pipeline editor built for rapid iteration
@@ -254,7 +261,7 @@ cask "1password-cli"
 cask "adobe-acrobat-reader"
 # Memory training application
 cask "anki"
-# Desktop password and login vault
+# Open source desktop password manager with encrypted vault and autofilling
 cask "bitwarden"
 # Not so boring notch That Rocks
 cask "theboredteam/boring-notch/boring-notch"
@@ -272,15 +279,21 @@ cask "cmux"
 cask "discord"
 # Window peeking utility app
 cask "dockdoor"
+# App to build and share containerised applications and microservices
+cask "docker-desktop"
 # A terminal-based Docker container monitoring tool
 cask "amir20/dtop/dtop"
 # Desktop client for Filen.io
 cask "filen"
 # Web browser
 cask "firefox"
+# Fira Code patched with Nerd Fonts developer icons
 cask "font-fira-code-nerd-font"
+# Hack patched with Nerd Fonts developer icons
 cask "font-hack-nerd-font"
+# JetBrains Mono patched with Nerd Fonts developer icons
 cask "font-jetbrains-mono-nerd-font"
+# Meslo LG patched with Nerd Fonts developer icons
 cask "font-meslo-lg-nerd-font"
 # Set of tools to manage resources and applications hosted on Google Cloud
 cask "gcloud-cli"
@@ -300,6 +313,8 @@ cask "obsidian"
 cask "orbstack"
 # IDE for orchestrating AI coding agents across terminals and worktrees
 cask "stablyai/orca/orca", trusted: true
+# PDF reader, editor and annotator
+cask "pdf-expert"
 # Control your tools with a few keystrokes
 cask "raycast"
 # Text translation application
@@ -308,6 +323,8 @@ cask "reverso"
 cask "docker/tap/sbx", trusted: true
 # Team communication and collaboration software
 cask "slack"
+# Music streaming service
+cask "spotify"
 # Dictation tool including LLM reformatting
 cask "superwhisper"
 # Open-source code editor
@@ -317,10 +334,12 @@ cask "zen"
 # Video communication and virtual meeting platform
 cask "zoom"
 mas "AmneziaWG", id: 6478942365
+mas "BlancVPN", id: 6744585772
 mas "DuckDuckGo", id: 663592361
 mas "Endel", id: 1346247457
 mas "Flow", id: 1423210932
 mas "Gestimer", id: 6447125648
+mas "Goodnotes", id: 1444383602
 mas "Happ", id: 6746188973
 mas "Hidden Bar", id: 1452453066
 mas "Keynote", id: 409183694
@@ -328,8 +347,10 @@ mas "Microsoft Excel", id: 462058435
 mas "Microsoft Outlook", id: 985367838
 mas "Microsoft PowerPoint", id: 462062816
 mas "Microsoft Word", id: 462054704
+mas "Notability", id: 360593530
 mas "Numbers", id: 409203825
 mas "Pages", id: 409201541
+mas "PDF Viewer", id: 1120099014
 mas "Telegram", id: 747648890
 mas "Toggl Track", id: 1291898086
 mas "WireGuard", id: 1451685025
@@ -372,6 +393,8 @@ vscode "tamasfe.even-better-toml"
 vscode "usernamehw.errorlens"
 vscode "vscodevim.vim"
 vscode "yzhang.markdown-all-in-one"
+npm "@anthropic-ai/sandbox-runtime"
 npm "@earendil-works/pi-coding-agent"
+npm "@excalidraw/cli"
 npm "ctx7"
 npm "firecrawl-cli"
