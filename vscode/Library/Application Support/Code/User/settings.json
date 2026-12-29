@@ -198,7 +198,7 @@
   // PYTHON
   "python.terminal.activateEnvironment": false,
   "python.languageServer": "Pylance",
-  "python.defaultInterpreterPath": ".venv/bin/python",
+  "python.defaultInterpreterPath": "/opt/homebrew/bin/python3",
   "[python]": {
     "editor.defaultFormatter": "charliermarsh.ruff",
     "editor.defaultFoldingRangeProvider": "charliermarsh.ruff",
@@ -285,4 +285,5 @@
     "Status"
   ],
   "containers.containers.label": "ContainerName",
+  "claudeCode.newLook": true,
 }
